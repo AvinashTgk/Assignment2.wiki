@@ -2,7 +2,7 @@
 
 1. Index page
 
-![Index](Assignment2/Documentation/index.PNG)
+![](https://github.com/AvinashTgk/Assignment2/blob/master/Documentation/index.PNG)
 
 This page appears first, which contains both the Login and Register buttons.
 

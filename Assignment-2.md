@@ -2,7 +2,7 @@
 
 1. Index page
 
-![](Assignment2/Documentation/index.PNG)
+![Index](Assignment2/Documentation/index.PNG)
 
 This page appears first, which contains both the Login and Register buttons.
 
